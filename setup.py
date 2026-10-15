@@ -10,8 +10,8 @@ def readme():
 
 
 setup(
-    author="Corteva Data Engineering",
-    author_email="DL-Delta-Devs@corteva.com",
+    author="Vylor Data Engineering",
+    author_email="DL-Delta-Devs@vylor.com",
     classifiers=[
         "Framework :: Django",
         "Intended Audience :: Developers",
@@ -54,11 +54,11 @@ setup(
             "sphinx_rtd_theme",
         ]
     },
-    url="https://github.com/corteva/djangorestframework-mvt",
+    url="https://github.com/vylor/djangorestframework-mvt",
     version=__version__,
     zip_safe=False,
     project_urls={
-        "Documentation": "https://corteva.github.io/djangorestframework-mvt",
-        "Source": "https://github.com/corteva/djangorestframework-mvt",
+        "Documentation": "https://vylor.github.io/djangorestframework-mvt",
+        "Source": "https://github.com/vylor/djangorestframework-mvt",
     },
 )

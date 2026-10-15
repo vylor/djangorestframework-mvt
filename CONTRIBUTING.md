@@ -1,6 +1,6 @@
 # Contributing
 
-Go [here](https://github.com/corteva/djangorestframework-mvt/issues) to create a new issue or view issues.
+Go [here](https://github.com/vylor/djangorestframework-mvt/issues) to create a new issue or view issues.
 
 ## Types of Contributions
 
@@ -11,7 +11,7 @@ Go [here](https://github.com/corteva/djangorestframework-mvt/issues) to create a
 - Documentation
     * Sphinx compatibility required
 - Bug Reports:
-    * Report [here](https://github.com/corteva/djangorestframework-mvt/issues)
+    * Report [here](https://github.com/vylor/djangorestframework-mvt/issues)
     * Operating system name and version required
     * Database name and version required
     * Python version required

@@ -25,8 +25,8 @@ sys.path.insert(0, os.path.abspath("../rest_framework_mvt"))
 # -- Project information -----------------------------------------------------
 
 project = "djangorestframework-mvt"
-copyright = "2019, Corteva Agriscience™ Data Engineering"
-author = "Corteva Agriscience™ Data Engineering"
+copyright = "2019-2026, Vylor™ Data Engineering"
+author = "Vylor™ Data Engineering"
 
 version = VERSION
 release = VERSION
