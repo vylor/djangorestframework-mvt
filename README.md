@@ -1,6 +1,6 @@
 # [djangorestframework-mvt](https://vylor.github.io/djangorestframework-mvt)
 
-A Django REST Framework extension for creating views that serialize model data to Google Protobuf encoded Map Box Vector Tiles via Postgres.
+A Django REST Framework extension for creating views that serialize model data to Google Protobuf encoded Mapbox Vector Tiles via Postgres.
 
 [![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
 [![Build Status](https://travis-ci.org/vylor/djangorestframework-mvt.svg?branch=master)](https://travis-ci.org/vylor/djangorestframework-mvt)
